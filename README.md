@@ -1,8 +1,8 @@
+# Hi, I'm 江流儿 👋
+
 <div align="center">
 
 <img src="assets/banner.svg" width="100%" alt="江流儿 · Developer" />
-
-<br/>
 
 <samp>
 <a href="https://github.com/jiangliuera?tab=repositories">projects</a> ·
@@ -13,53 +13,68 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+I'm a developer who builds tools for the power industry — and for myself. By day I work on energy digitalization: data acquisition, point-table engineering, fault-handling workflows and web platforms that turn massive grid data into something humans can actually read. By night I tinker with AI coding agents, automation scripts, and camera color science.
 
-## whoami
-
-```python
-class JiangLiuEr:
-    """Developer. I build tools that remove repetitive work."""
-
-    role = "Python Developer"
-    focus = ["automation", "data", "AI tools", "energy digitalization"]
-    stack = ["Python", "FastAPI", "Django", "Linux", "SQL"]
-    motto = "人生苦短，我学 Python"
-
-    def currently(self):
-        return [
-            "exploring AI coding agents",
-            "building data & automation tools",
-            "hacking camera color science",
-        ]
-```
-
-我是一名开发者，主力 **Python**。喜欢把重复劳动脚本化、把数据做成看得懂的东西、把新工具真正装起来跑一遍。白天写代码处理电力与能源数据，业余折腾 AI 编程工具和摄影——最近给索尼 ZV-E10 一代开发了一套富士胶片模拟滤镜。
+我是一名开发者，主力 **Python**。白天为电力行业造工具：数据采集、点表工程、故障处置、把海量电网数据做成能看懂的 Web 平台；晚上折腾 AI 编程智能体、自动化脚本和相机色彩。人生苦短，我学 Python。
 
 > AI 是全人类的成就，技术应该开放、理性地讨论。
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## What I Build
+## Things I've Built
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### 🤖 Automation
-把统计、审核、报表这类重复流程变成一键脚本，能自动化的绝不手动。
+### ⚡ Grid Data Web Platform
+电力测点数据 Web 平台：后端服务 + 前端应用 + 部署工具链，处理上千个测点数据文件与图纸资料，把调度数据做成可查、可视、可交付的系统。
 
-</td>
-<td width="33%" valign="top">
-
-### 📊 Data Tools
-数据处理与可视化：Pandas / NumPy 清洗分析，FastAPI / Django 做成服务和大屏。
+`Python` `JavaScript` `Shell` `WebApp`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### ⚡ Energy × AI
-电力与新能源数字化：数据采集、功率预测、虚拟电厂方向的工程实践。
+### 🔌 Point-Table Generator
+点表生成工具：把繁琐的人工点表整理变成自动化生成，现场工程师的减负神器，已发布可用版本。
+
+`Python` `Excel` `Automation`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛠️ Fault-Handling Toolkit
+配网故障处置与 SCA 点位自动化工具集：脚本化处理故障流程与点位数据，替代重复手工操作。
+
+`Python` `Power Grid` `Scripts`
+
+</td>
+<td width="50%" valign="top">
+
+### 📷 [zve10-fuji-filters](https://github.com/jiangliuera/zve10-fuji-filters)
+给索尼 ZV-E10 一代开发的富士胶片模拟滤镜：12 款滤镜的生成源码、训练参数与相机配方，附 Muse 技能。
+
+`Python` `Color Science` `LUT`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧾 Life Automation Tools
+发票抽奖查询、个人助手脚本集——生活里的小麻烦，也值得写个工具解决。
+
+`Python` `Tkinter` `Scripts`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧪 AI Coding Lab
+长期实验 AI 编程工作流：Claude Code、Codex、Grok Build、Antigravity、DeepSeek harness，配 Kali / 麒麟 Linux 虚拟机实验环境。
+
+`AI Agents` `Linux` `VM`
 
 </td>
 </tr>
@@ -67,7 +82,38 @@ class JiangLiuEr:
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Featured Projects
+## What I Do
+
+- 🤖 **Automation first** — 统计、审核、报表、点表，能脚本化的绝不手动
+- 📊 **Data into products** — Pandas / NumPy 处理分析，FastAPI / Django 做成服务与大屏
+- ⚡ **Energy × AI** — 新能源数字化、功率预测、虚拟电厂方向的工程实践
+- 📷 **Camera hacking** — 胶片模拟、LUT 与机内滤镜的色彩实验
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,js,linux,mysql,git,github,vscode,cpp&theme=dark&perline=11" alt="skills" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Python-0a1628?style=flat-square&logo=python&logoColor=ffd343" alt="Python" />
+<img src="https://img.shields.io/badge/Pandas-0a1628?style=flat-square&logo=pandas&logoColor=e2e8f0" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-0a1628?style=flat-square&logo=numpy&logoColor=7dd3fc" alt="NumPy" />
+<img src="https://img.shields.io/badge/FastAPI-0a1628?style=flat-square&logo=fastapi&logoColor=34d399" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Django-0a1628?style=flat-square&logo=django&logoColor=86efac" alt="Django" />
+<img src="https://img.shields.io/badge/JavaScript-0a1628?style=flat-square&logo=javascript&logoColor=facc15" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Linux-0a1628?style=flat-square&logo=linux&logoColor=facc15" alt="Linux" />
+<img src="https://img.shields.io/badge/SQL-0a1628?style=flat-square&logo=mysql&logoColor=7dd3fc" alt="SQL" />
+<img src="https://img.shields.io/badge/C%2B%2B-0a1628?style=flat-square&logo=cplusplus&logoColor=7dd3fc" alt="C++" />
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Open Source
 
 <div align="center">
 
@@ -78,39 +124,6 @@ class JiangLiuEr:
 <a href="https://github.com/jiangliuera/pythonProject"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jiangliuera&repo=pythonProject&hide_border=true&bg_color=0a1628&title_color=7dd3fc&text_color=cbd5e1&icon_color=f59e0b" alt="pythonProject" /></a>
 
 </div>
-
-- [**zve10-fuji-filters**](https://github.com/jiangliuera/zve10-fuji-filters) — 索尼 ZV-E10 一代富士胶片模拟滤镜：12 款滤镜、生成源码、相机参数配方
-- [**wjx**](https://github.com/jiangliuera/wjx) — 多种模式、速度可调节的 Python 工具
-- [**file_deleter**](https://github.com/jiangliuera/file_deleter) — C++ 文件处理工具
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,linux,mysql,git,github,vscode,cpp&theme=dark&perline=10" alt="skills" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Python-0a1628?style=flat-square&logo=python&logoColor=ffd343" alt="Python" />
-<img src="https://img.shields.io/badge/Pandas-0a1628?style=flat-square&logo=pandas&logoColor=e2e8f0" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-0a1628?style=flat-square&logo=numpy&logoColor=7dd3fc" alt="NumPy" />
-<img src="https://img.shields.io/badge/FastAPI-0a1628?style=flat-square&logo=fastapi&logoColor=34d399" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Django-0a1628?style=flat-square&logo=django&logoColor=86efac" alt="Django" />
-<img src="https://img.shields.io/badge/Linux-0a1628?style=flat-square&logo=linux&logoColor=facc15" alt="Linux" />
-<img src="https://img.shields.io/badge/SQL-0a1628?style=flat-square&logo=mysql&logoColor=7dd3fc" alt="SQL" />
-<img src="https://img.shields.io/badge/C%2B%2B-0a1628?style=flat-square&logo=cplusplus&logoColor=7dd3fc" alt="C++" />
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## Currently Exploring
-
-- 🧠 AI 编程智能体：Claude Code、Codex、Grok Build 的实际工作流
-- 🔌 能源数据工程：采集、预测与可视化
-- 📷 相机色彩科学：胶片模拟、LUT 与机内滤镜
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
