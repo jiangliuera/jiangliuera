@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="江流儿 · Developer" />
+<img src="assets/hero.svg" width="100%" alt="江流儿 · Developer" />
 
 <samp>
 <a href="https://github.com/jiangliuera?tab=repositories">projects</a> ·
@@ -23,62 +23,18 @@ I'm a developer who builds tools for the power industry — and for myself. By d
 
 ## Things I've Built
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### ⚡ Grid Data Web Platform
-电力测点数据 Web 平台：后端服务 + 前端应用 + 部署工具链，处理上千个测点数据文件与图纸资料，把调度数据做成可查、可视、可交付的系统。
+<img src="assets/card-grid.svg" width="49%" alt="Grid Data Web Platform" />
+<img src="assets/card-point.svg" width="49%" alt="Point-Table Generator" />
 
-`Python` `JavaScript` `Shell` `WebApp`
+<img src="assets/card-fault.svg" width="49%" alt="Fault-Handling Toolkit" />
+<a href="https://github.com/jiangliuera/zve10-fuji-filters"><img src="assets/card-fuji.svg" width="49%" alt="zve10-fuji-filters" /></a>
 
-</td>
-<td width="50%" valign="top">
+<img src="assets/card-life.svg" width="49%" alt="Life Automation Tools" />
+<img src="assets/card-lab.svg" width="49%" alt="AI Coding Lab" />
 
-### 🔌 Point-Table Generator
-点表生成工具：把繁琐的人工点表整理变成自动化生成，现场工程师的减负神器，已发布可用版本。
-
-`Python` `Excel` `Automation`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛠️ Fault-Handling Toolkit
-配网故障处置与 SCA 点位自动化工具集：脚本化处理故障流程与点位数据，替代重复手工操作。
-
-`Python` `Power Grid` `Scripts`
-
-</td>
-<td width="50%" valign="top">
-
-### 📷 [zve10-fuji-filters](https://github.com/jiangliuera/zve10-fuji-filters)
-给索尼 ZV-E10 一代开发的富士胶片模拟滤镜：12 款滤镜的生成源码、训练参数与相机配方，附 Muse 技能。
-
-`Python` `Color Science` `LUT`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧾 Life Automation Tools
-发票抽奖查询、个人助手脚本集——生活里的小麻烦，也值得写个工具解决。
-
-`Python` `Tkinter` `Scripts`
-
-</td>
-<td width="50%" valign="top">
-
-### 🧪 AI Coding Lab
-长期实验 AI 编程工作流：Claude Code、Codex、Grok Build、Antigravity、DeepSeek harness，配 Kali / 麒麟 Linux 虚拟机实验环境。
-
-`AI Agents` `Linux` `VM`
-
-</td>
-</tr>
-</table>
+</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -135,6 +91,14 @@ I'm a developer who builds tools for the power industry — and for myself. By d
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiangliuera&layout=compact&hide_border=true&langs_count=6&bg_color=0a1628&title_color=7dd3fc&text_color=cbd5e1" height="170" alt="top languages" />
 
 <img src="https://streak-stats.demolab.com?user=jiangliuera&hide_border=true&background=0A1628&stroke=155E75&ring=F59E0B&fire=F59E0B&currStreakLabel=7DD3FC&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="streak" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=jiangliuera&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="trophies" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jiangliuera&bg_color=0a1628&color=7dd3fc&line=f59e0b&point=22d3ee&area=true&area_color=155e75&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="activity graph" />
 
 <br/><br/>
 
