@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="196" viewBox="0 0 580 196">
+<rect width="580" height="196" fill="#ffffff"/>
+<rect x="1" y="1" width="578" height="194" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="534" y="52" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="30" fill="#cccccc">03</text>
+<text x="36" y="60" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="26" font-weight="700" fill="#111111">Fault-Handling Toolkit</text>
+<text x="36" y="96" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="18" fill="#333333">配网故障处置工具集</text>
+<text x="36" y="128" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="15.5" fill="#777777">故障流程与 SCA 点位自动化</text>
+<line x1="36" y1="146" x2="544" y2="146" stroke="#e5e5e5"/>
+<text x="36" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="14" fill="#555555">Python · Power Grid · Scripts</text>
+</svg>

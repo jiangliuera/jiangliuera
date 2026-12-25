@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<rect width="1200" height="420" fill="#ffffff"/>
+<rect x="28" y="28" width="1144" height="364" fill="none" stroke="#111111" stroke-width="1.4"/>
+<rect x="36" y="36" width="1128" height="348" fill="none" stroke="#111111" stroke-width="0.6" opacity="0.45"/>
+<text x="600" y="108" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15" letter-spacing="10" fill="#666666">DEVELOPER · PYTHON · ENERGY × AI</text>
+<text x="600" y="216" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="104" font-weight="700" letter-spacing="26" fill="#111111">江流儿</text>
+<line x1="500" y1="248" x2="700" y2="248" stroke="#111111" stroke-width="1.4"/>
+<circle cx="600" cy="248" r="3.5" fill="#111111"/>
+<text x="600" y="296" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="25" letter-spacing="8" fill="#333333">新能源数字化 · 电力 AI</text>
+<text x="600" y="340" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="18" fill="#777777">I build tools that turn grid data into intelligence.</text>
+<text x="64" y="72" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#999999">jiangliuera</text>
+<text x="1136" y="72" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#999999">est. 2019</text>
+<text x="64" y="372" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#999999">python / automation / data</text>
+<text x="1136" y="372" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#999999">AI for all humanity</text>
+</svg>
