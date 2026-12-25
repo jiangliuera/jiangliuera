@@ -1,46 +1,65 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="江流儿 · 新能源数字化 · 电力 AI" />
+<img src="assets/banner.svg" width="100%" alt="江流儿 · Developer" />
 
 <br/>
 
-<a href="https://github.com/jiangliuera?tab=followers"><img src="https://img.shields.io/github/followers/jiangliuera?style=flat-square&logo=github&label=Followers&labelColor=0a1628&color=155e75" alt="followers" /></a>
-<a href="https://github.com/jiangliuera?tab=repositories"><img src="https://img.shields.io/badge/Repositories-7-155e75?style=flat-square&logo=github&labelColor=0a1628" alt="repos" /></a>
-<img src="https://komarev.com/ghpvc/?username=jiangliuera&style=flat-square&color=155e75&label=Profile+Views&labelColor=0a1628" alt="views" />
+<samp>
+<a href="https://github.com/jiangliuera?tab=repositories">projects</a> ·
+<a href="https://github.com/jiangliuera/zve10-fuji-filters">zve10-fuji-filters</a> ·
+<a href="https://github.com/jiangliuera?tab=stars">stars</a> ·
+<a href="https://github.com/jiangliuera?tab=followers">followers</a>
+</samp>
 
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## ❖ 关于我
+## whoami
 
-<table>
-<tr>
-<td width="58%" valign="top">
+```python
+class JiangLiuEr:
+    """Developer. I build tools that remove repetitive work."""
 
-**新能源数字化 / 电力 AI 工程师**，4 年以上电力自动化与新能源数字化项目经验。
+    role = "Python Developer"
+    focus = ["automation", "data", "AI tools", "energy digitalization"]
+    stack = ["Python", "FastAPI", "Django", "Linux", "SQL"]
+    motto = "人生苦短，我学 Python"
 
-熟悉电网调度自动化体系——调度控制系统、集中监控、配网自动化、SCADA / EMS；聚焦新能源数据采集、功率预测、虚拟电厂、零碳园区与能源管理平台。
+    def currently(self):
+        return [
+            "exploring AI coding agents",
+            "building data & automation tools",
+            "hacking camera color science",
+        ]
+```
 
-用 **Python** 把数据处理、自动化与业务流程做成工具。业余折腾摄影与相机色彩。
+我是一名开发者，主力 **Python**。喜欢把重复劳动脚本化、把数据做成看得懂的东西、把新工具真正装起来跑一遍。白天写代码处理电力与能源数据，业余折腾 AI 编程工具和摄影——最近给索尼 ZV-E10 一代开发了一套富士胶片模拟滤镜。
 
 > AI 是全人类的成就，技术应该开放、理性地讨论。
 
-</td>
-<td width="42%" valign="top">
+<img src="assets/divider.svg" width="100%" alt="" />
 
-```yaml
-focus:
-  - 新能源数字化
-  - 电力 AI
-  - 调度自动化
-stack:
-  - Python
-  - Pandas / NumPy
-  - FastAPI / Django
-  - Linux / SQL
-motto: "人生苦短，我学 Python"
-```
+## What I Build
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🤖 Automation
+把统计、审核、报表这类重复流程变成一键脚本，能自动化的绝不手动。
+
+</td>
+<td width="33%" valign="top">
+
+### 📊 Data Tools
+数据处理与可视化：Pandas / NumPy 清洗分析，FastAPI / Django 做成服务和大屏。
+
+</td>
+<td width="33%" valign="top">
+
+### ⚡ Energy × AI
+电力与新能源数字化：数据采集、功率预测、虚拟电厂方向的工程实践。
 
 </td>
 </tr>
@@ -48,47 +67,25 @@ motto: "人生苦短，我学 Python"
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## ❖ 专业领域
+## Featured Projects
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/电力调度自动化-0a1628?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/SCADA%20%2F%20EMS-12314f?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/新能源数据采集-155e75?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/功率预测-0e7490?style=for-the-badge" alt="" />
-<br/>
-<img src="https://img.shields.io/badge/虚拟电厂-312e81?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/零碳园区-14532d?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/能源管理平台-713f12?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/项目交付-3b0764?style=for-the-badge" alt="" />
+<a href="https://github.com/jiangliuera/zve10-fuji-filters"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jiangliuera&repo=zve10-fuji-filters&hide_border=true&bg_color=0a1628&title_color=7dd3fc&text_color=cbd5e1&icon_color=f59e0b" alt="zve10-fuji-filters" /></a>
+<a href="https://github.com/jiangliuera/wjx"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jiangliuera&repo=wjx&hide_border=true&bg_color=0a1628&title_color=7dd3fc&text_color=cbd5e1&icon_color=f59e0b" alt="wjx" /></a>
+
+<a href="https://github.com/jiangliuera/file_deleter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jiangliuera&repo=file_deleter&hide_border=true&bg_color=0a1628&title_color=7dd3fc&text_color=cbd5e1&icon_color=f59e0b" alt="file_deleter" /></a>
+<a href="https://github.com/jiangliuera/pythonProject"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jiangliuera&repo=pythonProject&hide_border=true&bg_color=0a1628&title_color=7dd3fc&text_color=cbd5e1&icon_color=f59e0b" alt="pythonProject" /></a>
 
 </div>
 
-<br/>
-
-| 方向 | 经验 |
-| :--- | :--- |
-| **调度自动化** | D5000、新一代调度控制系统、open5200、集中监控、配网自动化系统建设与调试 |
-| **新能源数字化** | 场站数据采集与设备接入、功率预测平台部署、能源管理系统、虚拟电厂与零碳园区实施 |
-| **软件开发** | Python 数据处理与自动化工具、Web 框架开发、数据可视化大屏 |
-| **项目交付** | 需求分析、方案设计、系统部署、接口联调、现场调试、验收管理 |
+- [**zve10-fuji-filters**](https://github.com/jiangliuera/zve10-fuji-filters) — 索尼 ZV-E10 一代富士胶片模拟滤镜：12 款滤镜、生成源码、相机参数配方
+- [**wjx**](https://github.com/jiangliuera/wjx) — 多种模式、速度可调节的 Python 工具
+- [**file_deleter**](https://github.com/jiangliuera/file_deleter) — C++ 文件处理工具
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## ❖ 代表成果
-
-<div align="center">
-
-| 配网开关感知率 | 数据可视化 | 自动化工具 | 荣誉 |
-| :---: | :---: | :---: | :---: |
-| **15% → 77%** | 一屏呈现 | 脚本代劳 | 专利 · 软考 |
-| Python 程序提升 | 业务汇报大屏 | 统计与审核流程 | 应用型专利 / 网络工程师 |
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## ❖ 技术栈
+## Tech Stack
 
 <div align="center">
 
@@ -103,32 +100,21 @@ motto: "人生苦短，我学 Python"
 <img src="https://img.shields.io/badge/Django-0a1628?style=flat-square&logo=django&logoColor=86efac" alt="Django" />
 <img src="https://img.shields.io/badge/Linux-0a1628?style=flat-square&logo=linux&logoColor=facc15" alt="Linux" />
 <img src="https://img.shields.io/badge/SQL-0a1628?style=flat-square&logo=mysql&logoColor=7dd3fc" alt="SQL" />
+<img src="https://img.shields.io/badge/C%2B%2B-0a1628?style=flat-square&logo=cplusplus&logoColor=7dd3fc" alt="C++" />
 
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## ❖ 精选项目
+## Currently Exploring
 
-<div align="center">
-
-<a href="https://github.com/jiangliuera/zve10-fuji-filters"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jiangliuera&repo=zve10-fuji-filters&hide_border=true&bg_color=0a1628&title_color=7dd3fc&text_color=cbd5e1&icon_color=f59e0b" alt="zve10-fuji-filters" /></a>
-<a href="https://github.com/jiangliuera/wjx"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jiangliuera&repo=wjx&hide_border=true&bg_color=0a1628&title_color=7dd3fc&text_color=cbd5e1&icon_color=f59e0b" alt="wjx" /></a>
-
-<a href="https://github.com/jiangliuera/file_deleter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jiangliuera&repo=file_deleter&hide_border=true&bg_color=0a1628&title_color=7dd3fc&text_color=cbd5e1&icon_color=f59e0b" alt="file_deleter" /></a>
-<a href="https://github.com/jiangliuera/pythonProject"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jiangliuera&repo=pythonProject&hide_border=true&bg_color=0a1628&title_color=7dd3fc&text_color=cbd5e1&icon_color=f59e0b" alt="pythonProject" /></a>
-
-</div>
-
-| 项目 | 说明 |
-| :--- | :--- |
-| [zve10-fuji-filters](https://github.com/jiangliuera/zve10-fuji-filters) | 索尼 ZV-E10 一代富士胶片模拟滤镜：12 款滤镜、生成源码、相机参数配方 |
-| [wjx](https://github.com/jiangliuera/wjx) | 多种模式、速度可调节的 Python 工具 |
-| [file_deleter](https://github.com/jiangliuera/file_deleter) | C++ 文件处理工具 |
+- 🧠 AI 编程智能体：Claude Code、Codex、Grok Build 的实际工作流
+- 🔌 能源数据工程：采集、预测与可视化
+- 📷 相机色彩科学：胶片模拟、LUT 与机内滤镜
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## ❖ GitHub 数据
+## GitHub Stats
 
 <div align="center">
 
@@ -147,8 +133,9 @@ motto: "人生苦短，我学 Python"
 
 <div align="center">
 
-### 理性讨论，开放共享。AI 属于全人类。
+<samp>理性讨论，开放共享。AI 属于全人类。</samp>
 
+<br/>
 <sub>Powered by data · Driven by curiosity</sub>
 
 </div>
