@@ -115,11 +115,7 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jiangliuera/jiangliuera/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jiangliuera/jiangliuera/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/jiangliuera/jiangliuera/output/github-snake.svg" />
-</picture>
+<img src="https://ghchart.rshah.org/2c5364/jiangliuera" alt="contribution chart" />
 
 </div>
 
