@@ -63,7 +63,7 @@ I'm a developer who builds tools for the power industry — and for myself. By d
 <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
 <img src="https://img.shields.io/badge/SQL-111111?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/C%2B%2B-0a1628?style=flat-square&logo=cplusplus&logoColor=7dd3fc" alt="C++" />
+<img src="https://img.shields.io/badge/C%2B%2B-111111?style=flat-squarebadge/C%2B%2B-0a1628?style=flat-square&logo=cplusplus&logoColor=7dd3fclogo=cplusplusbadge/C%2B%2B-0a1628?style=flat-square&logo=cplusplus&logoColor=7dd3fclogoColor=white" alt="C++" />
 
 </div>
 
