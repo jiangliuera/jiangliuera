@@ -114,14 +114,6 @@ class JiangLiuEr:
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=jiangliuera&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="trophies" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jiangliuera&bg_color=0a1628&color=7dd3fc&line=f59e0b&point=22d3ee&area=true&area_color=155e75&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="activity graph" />
-
-<br/><br/>
-
 <img src="https://ghchart.rshah.org/0e7490/jiangliuera" alt="contribution chart" />
 
 </div>
